@@ -1,0 +1,3 @@
+For the tech team, configuring and deploying applications is a super time-consuming process. In fact, we'd rather not have to bother with it at all, which is why we've built an automated system for managing it.
+
+TAMUhack applications (registration, landing page, etc.) are continuously deployed using the [GitOps](https://www.weave.works/technologies/gitops/) model, which was published by WeaveWorks in 2017. They can explain it better than I can, but essentially, this repository provides versioning of TAMUhack infrastructure through Git commits. This makes it super easy for us to roll back changes on our live, user-facing sites at any point in time by simply reverting to the last working commit.
